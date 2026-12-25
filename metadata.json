@@ -1,0 +1,6 @@
+{
+  "name": "Daypop",
+  "description": "A bold, playful AI-powered productivity and project dashboard with focus sprints, smart task extraction, brief writing, visual cover studio, and weekly momentum insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
